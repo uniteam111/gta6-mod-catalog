@@ -1,0 +1,160 @@
+{
+  "name": "我的 GTA6 / Tequila 自用模组目录",
+  "mods": [
+    {
+      "id": "menyoo-dx12",
+      "title": "Menyoo DX12 修改器",
+      "author": "joeplenty",
+      "version": "4.3.2",
+      "summary": "内置修改器：刷车、传送、Object Spooner、天气时间、保镖、改装等（F4 打开）。",
+      "description": "Menyoo DX12 是一款带 DirectX 12 覆盖层的修改器与模组菜单，支持玩家/载具/武器/天气/时间、传送、Object Spooner、保镖等。官方 4.3.2 包内含 Install-Menyoo.cmd 安装器；如市场自动安装后目录结构不对，可用浏览器下载后按安装器手动安装（注意 ReShade 占用 dxgi.dll 时选 version.dll 模式）。",
+      "categories": [
+        "修改器",
+        "菜单"
+      ],
+      "tags": [
+        "trainer",
+        "menyoo",
+        "spooner"
+      ],
+      "requires": [
+        "Tequila / VODKA 等 DX12 启动器"
+      ],
+      "license": "MIT",
+      "homepage": "https://github.com/joeplenty/menyoo-dx12",
+      "updated_at": "2026-12-18",
+      "download_url": "https://github.com/joeplenty/menyoo-dx12/releases/download/v4.3.2/Menyoo-DX12-v4.3.2-Windows-x64.zip",
+      "file_name": "Menyoo-DX12-v4.3.2-Windows-x64.zip",
+      "sha256": "620e80f544ad0fcfaa282d35f8e83b953d7e61d698a405ad602a62ecbeba3722"
+    },
+    {
+      "id": "selfradio",
+      "title": "Self Radio + 电台字幕 (Rxdey Radio Subtitles)",
+      "author": "Rxdey",
+      "version": "0.7.0",
+      "summary": "在电台轮盘里加入自电台（本地歌曲/网络电台），并显示歌词、电台节目和警用无线电字幕。",
+      "description": "把本地音乐（支持同名 .lrc 歌词）或网络电台加入 GTA6 电台轮盘，并显示歌词、电台节目对白和警频字幕。依赖 ViceHook。设置键 Ctrl+Alt+R（旧版显示为 Ctrl+Alt+7），切歌 Ctrl+Alt+←/→。官方已有 v0.7.1（本地音乐暂停续播、Native 按键穿透修复）。",
+      "categories": [
+        "电台",
+        "字幕",
+        "音效"
+      ],
+      "tags": [
+        "radio",
+        "self-radio",
+        "subtitles",
+        "vicehook"
+      ],
+      "requires": [
+        "ViceHook 0.10.1+"
+      ],
+      "license": "MIT",
+      "homepage": "https://github.com/Rxdey/radio-subtitles-mod",
+      "updated_at": "2026-12-26",
+      "download_url": "https://github.com/Rxdey/radio-subtitles-mod/releases/download/v0.7.0/radio-subtitles-v0.7.0.zip",
+      "file_name": "radio-subtitles-v0.7.0.zip",
+      "sha256": "94ec2f501ed9d05599687bbf14f1c440a133fa40ff9366bb149441e0835041ff",
+      "size": 13383600
+    },
+    {
+      "id": "x3gps",
+      "title": "x3GPS 智能导航",
+      "author": "Alexr03",
+      "version": "0.4.0",
+      "summary": "更合理的 GPS 路线（单行道/标记点更近一侧/最短距离）、路面箭头、转弯大箭头、自动转向灯、小地图缩放。",
+      "description": "单个 x3GPS.dll，无需脚本加载器。Home 打开设置（x3gps.ini 可改 open_key）。0.4.0 新增转弯大箭头和自动转向灯，并适配 Tequila 0.7 的 native 版本。",
+      "categories": [
+        "导航",
+        "玩法"
+      ],
+      "tags": [
+        "gps",
+        "navigation",
+        "x3gps"
+      ],
+      "license": "MIT",
+      "homepage": "https://libertycity.net/files/gta-6/249941-x3gps-sensible-gps-routes-and-minimap.html",
+      "updated_at": "2026-12-27",
+      "file_name": "x3gps-razumnye-marshruty-gps-i-masshtab_1798337041_273801.zip",
+      "sha256": "2a2ebcdefdaeb8c54829d0443dd2f50da02dbcfa996c72c4f758b77918eddb18",
+      "size": 163200
+    },
+    {
+      "id": "real-brands",
+      "title": "Real Brands 真实品牌",
+      "author": "SFXenzo",
+      "version": "1.0.1",
+      "summary": "把游戏里的虚构汽车/武器品牌换成真实品牌（Pegassi→Lamborghini 等），车型名保留。",
+      "description": "RealBrands_BySFXenzo.asi：约 40 个汽车品牌、180+ 车型名称替换为现实品牌，武器品牌和警察通报也会一起改。首次启动 60 秒后开始替换。1.0.1 修复短品牌名（如 BF）导致的崩溃。",
+      "categories": [
+        "文本",
+        "品牌"
+      ],
+      "tags": [
+        "real-brands",
+        "brands",
+        "asi"
+      ],
+      "requires": [
+        "ViceHook 0.10.1+"
+      ],
+      "homepage": "https://libertycity.net/files/gta-6/250338-real-brands-real-world-car-and-weapon.html",
+      "updated_at": "2026-12-17",
+      "file_name": "real-brands-nastojashhie-marki-mashin-i_1797493703_123811.zip",
+      "sha256": "da2d7aaa41f71d2ae0f97ef1ffe77719cd5577cbfb8971b75f6355861c1bce98",
+      "size": 100935
+    },
+    {
+      "id": "leonidasub",
+      "title": "LeonidaSub 路人/电台字幕",
+      "author": "Rakanrkk",
+      "version": "1.2.0",
+      "summary": "给路人头顶、电台、警频加中文字幕（54k+ 对白），可切繁体/简体/英文，四种通道独立开关。",
+      "description": "LeonidaSub.asi + LeonidaSub.toml：NPC 头顶、车载电台、音乐、警频四通道字幕；需 ViceHook。\\ 打开设置面板，F2 开关浮层，Z 切换双语，End 预览。官方 1.2.0 之后又有新版（如 1.4.x）。",
+      "categories": [
+        "字幕"
+      ],
+      "tags": [
+        "subtitles",
+        "npc",
+        "radio",
+        "vicehook"
+      ],
+      "requires": [
+        "ViceHook 0.10.1+"
+      ],
+      "homepage": "https://github.com/Rakanrkk/LeonidaSub",
+      "updated_at": "2026-12-27",
+      "download_url": "https://github.com/Rakanrkk/LeonidaSub/releases/download/v1.2.0/LeonidaSub-windows-x64.zip",
+      "file_name": "LeonidaSub-windows-x64.zip",
+      "sha256": "1422c00c53b066265bf693a5f6c9887fee03361ffa25e4a3d2624669e88f6faa",
+      "size": 4695554
+    },
+    {
+      "id": "vipersistence",
+      "title": "VIPersistence 手机管车",
+      "author": "tangspeed",
+      "version": "1.2.4",
+      "summary": "游戏手机新增车库应用：最多保存 60 辆车，重启/重进后仍在原位，油漆改装油量车况都保留。",
+      "description": "packages\\vi_persistence 包（Luau + VIPersistencePhotos.asi），依赖 VISE 0.9.1+。Ctrl+F5 打开设置，Ctrl+F1 保存当前车。压缩包根目录是 vi_persistence 文件夹，解压后应放到 packages\\vi_persistence；更新时直接覆盖，不要先删旧文件夹（车辆照片在里面）。",
+      "categories": [
+        "载具",
+        "脚本"
+      ],
+      "tags": [
+        "cars",
+        "garage",
+        "vise",
+        "luau"
+      ],
+      "requires": [
+        "VISE 0.9.1+"
+      ],
+      "homepage": "https://libertycity.net/files/gta-6/251081-vipersistence-save-up-to-60-cars-that.html",
+      "updated_at": "2026-12-26",
+      "file_name": "vipersistence-save-up-to-60-cars-that_1798247377_737187.zip",
+      "sha256": "88fcff386cd7500e794e554d0d0f4609186e6212d633a5c3a0a8772900eb876c",
+      "size": 355493
+    }
+  ]
+}
